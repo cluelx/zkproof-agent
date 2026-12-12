@@ -1,0 +1,15 @@
+codebuddy-agent-sdk==0.3.303
+duckdb==2.0.1
+polars==2.2.0
+pyarrow==26.0.1
+streamlit==1.68.0
+plotly==7.2.0
+networkx==3.7
+
+# 仅界面自动化验收需要（可选）
+playwright==1.66.0
+
+pypdf==7.3.1
+requests>=2.32,<3
+
+resvg-py==0.5.0

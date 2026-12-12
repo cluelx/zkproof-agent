@@ -1,0 +1,22 @@
+# Local environments
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.workbuddy/
+.codebuddy/
+.ruff_cache/
+
+# Research artifacts
+artifacts/
+data/processed/
+data/raw/
+tools_proof/node_modules/
+tools_proof/work/
+
+# Archives
+*.zip
+*.miora
+*.log
