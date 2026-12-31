@@ -141,3 +141,4 @@
 2. 导入真实 149 节点图与 Nsight 事件，`analyze_graph/analyze_profile` 无需改接口即可支撑。
 3. 若要用 SDK 原生子 Agent，补一次 `agents=` + Task 工具的最小验证（当前实现已隔离，可替换）。
 4. 给 FTS 加中文分词（jieba 或 ICU），提升长查询召回。
+5. 论文读取覆盖审计（并入 `docs/course-roadmap.md` 的 B2）：未实现。目标能力为论文读取 MCP 的覆盖审计——逐块发放原文或原页图、页码级引文回证、缺项保留不减分母、输出覆盖报告；接入时同步改 `ROLE_TOOLS` 白名单与 `guard` 的预算与路径策略。
